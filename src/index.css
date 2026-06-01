@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+.resume-preview { transition: all 0.3s ease; }
+.resume-preview h1 { color: inherit; } .resume-preview h2 { color: inherit; }
+@media print { .resume-preview { box-shadow: none !important; border: none !important; } }
